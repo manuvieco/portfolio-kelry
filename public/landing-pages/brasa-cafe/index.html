@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brasa Café: cafés especiais, brunch artesanal e encontros que pedem mais tempo.">
+  <title>Brasa Café | Café especial, feito com calma</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#inicio">BRASA<span>CAFÉ</span></a>
+
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#menu">Menu</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#ambiente">Ambiente</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="outline-button desktop-cta" href="#contato">Reservar mesa</a>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Menu mobile">
+      <a href="#menu">Menu</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content" data-reveal>
+        <span class="kicker">Cidade Ocidental • Goiás</span>
+        <h1>Café especial, comida de verdade e tempo para ficar.</h1>
+        <p>Um espaço feito para encontros tranquilos, conversas longas e sabores que começam no cuidado.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#menu">Ver cardápio</a>
+          <a class="hero-link" href="#contato">Reservar uma mesa →</a>
+        </div>
+      </div>
+      <div class="hero-strip">
+        <span>Torra fresca</span>
+        <span>Ingredientes locais</span>
+        <span>Brunch artesanal</span>
+        <span>Ambiente acolhedor</span>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div class="container intro-grid">
+        <div data-reveal>
+          <span class="kicker dark">A essência do Brasa</span>
+          <h2>Feito devagar, servido no tempo certo.</h2>
+        </div>
+        <div data-reveal>
+          <p>
+            Selecionamos cafés de origem, ingredientes frescos e receitas simples,
+            preparadas com atenção. Aqui, cada detalhe convida você a desacelerar.
+          </p>
+          <a href="#historia">Conheça nossa história <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="kicker">Menu da casa</span>
+          <h2>Clássicos com personalidade.</h2>
+          <p>Uma seleção para qualquer hora do dia.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-reveal>
+            <span class="number">01</span>
+            <div>
+              <h3>Cafés</h3>
+              <p>Espresso, coado, cappuccino, latte e métodos especiais.</p>
+            </div>
+            <strong>A partir de R$ 8</strong>
+          </article>
+
+          <article class="menu-card" data-reveal>
+            <span class="number">02</span>
+            <div>
+              <h3>Brunch</h3>
+              <p>Tostadas, ovos, bowls, croissants e combinações da casa.</p>
+            </div>
+            <strong>A partir de R$ 22</strong>
+          </article>
+
+          <article class="menu-card" data-reveal>
+            <span class="number">03</span>
+            <div>
+              <h3>Doces</h3>
+              <p>Bolos, cookies, tortas e sobremesas produzidas diariamente.</p>
+            </div>
+            <strong>A partir de R$ 12</strong>
+          </article>
+
+          <article class="menu-card" data-reveal>
+            <span class="number">04</span>
+            <div>
+              <h3>Bebidas geladas</h3>
+              <p>Cold brew, sodas artesanais, chás e bebidas sazonais.</p>
+            </div>
+            <strong>A partir de R$ 14</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="historia">
+      <div class="story-image" data-reveal></div>
+      <div class="story-copy" data-reveal>
+        <span class="kicker dark">Nossa história</span>
+        <h2>Do grão à mesa, a gente conhece o caminho.</h2>
+        <p>
+          O Brasa nasceu da vontade de aproximar pessoas de cafés melhores,
+          produtores comprometidos e uma experiência mais humana.
+        </p>
+
+        <div class="story-stats">
+          <div><strong>12</strong><span>produtores parceiros</span></div>
+          <div><strong>7</strong><span>métodos de preparo</span></div>
+          <div><strong>100%</strong><span>torra brasileira</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atmosphere" id="ambiente">
+      <div class="container">
+        <div class="section-heading dark-heading" data-reveal>
+          <span class="kicker dark">Nosso espaço</span>
+          <h2>Um lugar para chegar sem pressa.</h2>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item gallery-large" data-reveal></div>
+          <div class="gallery-item gallery-small-one" data-reveal></div>
+          <div class="gallery-item gallery-small-two" data-reveal></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-section">
+      <div class="container quote-wrap" data-reveal>
+        <span class="quote-mark">“</span>
+        <blockquote>
+          O Brasa virou meu ponto de pausa durante a semana. O café é excelente,
+          mas o que mais conquista é a sensação de estar em casa.
+        </blockquote>
+        <div class="quote-author">
+          <strong>Lucas Martins</strong>
+          <span>Cliente desde 2024</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container contact-grid">
+        <div data-reveal>
+          <span class="kicker">Venha conhecer</span>
+          <h2>Seu próximo café já tem lugar.</h2>
+          <p>Reserve uma mesa ou passe para um café. A casa está aberta.</p>
+        </div>
+
+        <div class="contact-info" data-reveal>
+          <div>
+            <span>Horários</span>
+            <strong>Terça a domingo<br>8h às 20h</strong>
+          </div>
+          <div>
+            <span>Endereço</span>
+            <strong>Centro<br>Cidade Ocidental, GO</strong>
+          </div>
+          <a class="primary-button light" href="https://wa.me/5561981624432?text=Olá!%20Quero%20reservar%20uma%20mesa." target="_blank" rel="noopener">
+            Reservar pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <a class="brand" href="#inicio">BRASA<span>CAFÉ</span></a>
+      <span>© <span data-year></span> Brasa Café.</span>
+      <span>Projeto de portfólio por Kelry Manuelle.</span>
+    </div>
+  </footer>
+</body>
+</html>
