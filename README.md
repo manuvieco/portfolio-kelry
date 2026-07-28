@@ -1,132 +1,91 @@
-Olá! Sou Kelry Manuelle Vieira Correia, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedora em formação, com foco em oportunidades como Desenvolvedora Full Stack Júnior ou estagiária em Tecnologia da Informação.
+Kelry Manuelle | Portfólio
 
-Este repositório contém o código-fonte do meu portfólio profissional, criado para apresentar meus projetos, conhecimentos técnicos, formação acadêmica e experiência profissional.
+Este é o repositório do meu portfólio profissional.
 
-Portfólio on-line
+Sou estudante de Análise e Desenvolvimento de Sistemas no UNIDESC, com conclusão prevista para março de 2027. Estou buscando uma oportunidade de estágio em TI ou como Desenvolvedora Full Stack Júnior.
 
-Acesse o projeto publicado:
+Criei este portfólio para reunir os projetos que venho desenvolvendo durante meus estudos e mostrar, de forma prática, o que já consigo construir.
 
-https://manuvieco.github.io/portfolio-kelry/
+Portfólio publicado
 
-Sobre mim
+Acesse: https://manuvieco.github.io/portfolio-kelry/
 
-Atualmente curso Análise e Desenvolvimento de Sistemas no Centro Universitário do Centro-Oeste — UNIDESC, com previsão de conclusão em março de 2027.
+Sobre o portfólio
 
-Tenho desenvolvido projetos práticos para aprimorar meus conhecimentos em desenvolvimento web, aplicações mobile, interfaces responsivas, lógica de programação, integração com banco de dados e versionamento de código.
+O site foi desenvolvido com React e Vite e possui:
 
-Também atuo como Gerente de Cobrança na Prefeitura Municipal de Cidade Ocidental, experiência que fortaleceu habilidades como organização, responsabilidade, comunicação, atendimento ao público, acompanhamento de processos e cumprimento de prazos.
+layout responsivo para computador e celular;
 
-Tecnologias e conhecimentos
+modo claro e modo escuro;
 
-Front-end
+apresentação dos meus conhecimentos e experiência profissional;
 
-HTML5
+seção de projetos com links para demonstração e código;
 
-CSS3
-
-JavaScript
-
-React
-
-React Native
-
-Vite
-
-Desenvolvimento responsivo
-
-Back-end e banco de dados
-
-Python
-
-C#
-
-ASP.NET Core
-
-SQL
-
-Firebase
-
-Firestore
-
-Ferramentas
-
-Git
-
-GitHub
-
-Visual Studio Code
-
-Expo
+publicação automática pelo GitHub Pages.
 
 Projetos apresentados
 
 Manvielle Elegance
 
-Aplicação desenvolvida para praticar criação de interfaces, organização de componentes, integração entre páginas e estruturação de um projeto web.
+Aplicação full stack com área administrativa, autenticação, dashboard, busca, filtros e operações de cadastro, edição e exclusão de produtos e serviços.
+
+Tecnologias: Node.js, Express, EJS, PostgreSQL, JavaScript e CSS.
+
+Visualizar projeto
+
+Ver código
 
 Studio Aurora
 
-Landing page profissional criada para um salão de beleza, com foco em apresentação de serviços, identidade visual e experiência do usuário.
+Landing page criada para um salão de beleza. Trabalhei a apresentação dos serviços, depoimentos, perguntas frequentes, contato pelo WhatsApp e adaptação para diferentes tamanhos de tela.
+
+Tecnologias: HTML, CSS e JavaScript.
 
 Brasa Café
 
-Landing page desenvolvida para uma cafeteria, com apresentação do negócio, cardápio, informações de contato e layout responsivo.
+Landing page de uma cafeteria, com cardápio, história da marca, galeria e informações para reserva. O objetivo foi praticar uma identidade visual diferente e organizar bastante conteúdo sem deixar a navegação confusa.
+
+Tecnologias: HTML, CSS e JavaScript.
 
 Nexus Contábil
 
-Landing page institucional criada para um escritório contábil, com foco em clareza das informações, apresentação de serviços e contato com clientes.
+Landing page institucional para um escritório contábil, com apresentação de serviços, planos, etapas de atendimento e formulário de contato.
+
+Tecnologias: HTML, CSS e JavaScript.
 
 Pokédex Mobile
 
-Aplicativo desenvolvido com React Native e Firebase, contendo operações de cadastro, listagem, atualização e exclusão de Pokémon, além de recursos de favoritos.
+Aplicativo mobile desenvolvido para praticar componentes, estados, navegação entre telas e construção de uma interface temática.
 
-Objetivo do projeto
+Tecnologias: React Native, JavaScript e Expo.
 
-Este portfólio foi desenvolvido para:
+Ver código
 
-apresentar meus projetos de forma organizada;
+Tecnologias que venho estudando
 
-demonstrar meus conhecimentos técnicos;
+HTML, CSS e JavaScript;
 
-facilitar o acesso ao meu GitHub e LinkedIn;
+React e React Native;
 
-apoiar minhas candidaturas para estágio e vagas de Desenvolvedora Full Stack Júnior;
+Node.js e Express;
 
-acompanhar minha evolução profissional na área de tecnologia.
+Python;
 
-Como executar o projeto
+C# e ASP.NET Core;
 
-Clone este repositório:
+SQL, PostgreSQL e Firebase;
+
+Git e GitHub.
+
+Como executar o portfólio
 
 git clone https://github.com/manuvieco/portfolio-kelry.git
-
-Entre na pasta:
-
 cd portfolio-kelry
-
-Instale as dependências:
-
 npm install
-
-Inicie o ambiente de desenvolvimento:
-
 npm run dev
 
-Abra no navegador o endereço exibido no terminal, normalmente:
-
-http://localhost:5173/
-
-Como gerar a versão de produção
-
-npm run build
-
-Os arquivos finais serão gerados na pasta dist.
-
-Publicação
-
-O portfólio está publicado pelo GitHub Pages com deploy automático usando GitHub Actions.
-
-Sempre que uma alteração for enviada para a branch main, o site poderá ser atualizado automaticamente.
+Depois, abra no navegador o endereço exibido no terminal.
 
 Contato
 
@@ -137,9 +96,3 @@ LinkedIn: https://www.linkedin.com/in/kelry-manuelle-vieira-correia-379574386
 GitHub: https://github.com/manuvieco
 
 Portfólio: https://manuvieco.github.io/portfolio-kelry/
-
-Localização: Cidade Ocidental — Goiás
-
-Autora
-
-Desenvolvido por Kelry Manuelle Vieira Correia.
